@@ -7,5 +7,5 @@ function hasClash(a, b) {
     a.start < b.end &&
     b.start <= a.end;
 }
-
+ 
 module.exports = { hasClash };
